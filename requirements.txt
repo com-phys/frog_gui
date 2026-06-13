@@ -1,0 +1,6 @@
+customtkinter
+matplotlib
+numpy
+pythonnet
+seabreeze
+scipy

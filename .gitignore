@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec
+*.zip
+*.exe
+
+# Measurement and exported data
+*.RWD8
+*_scan.txt
+*_scan.json
+*_continuous_*.txt
+*_continuous_all.txt
+heatmap_*.png
+plot_*.png
+surface_*.png
+
+# Local scratch files
+patch_*.py
+New Text Document.txt
